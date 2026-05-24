@@ -1,0 +1,57 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cart</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+    <nav>
+
+    <a href="/">Home</a>
+
+</nav>
+
+    <h1>Your Cart</h1>
+
+    {% for item in cart_items %}
+
+    <div>
+
+        <img src="{{ item.product.image }}" width="200">
+
+        <h2>{{ item.product.name }}</h2>
+
+        <p>Price: ₹{{ item.product.price }}</p>
+
+        <p>Quantity: {{ item.quantity }}</p>
+
+        <p>Subtotal: ₹{{ item.subtotal }}</p>
+
+        <a href="/remove-from-cart/{{ item.product.id }}/">
+
+            <button>Remove</button>
+
+        </a>
+
+    </div>
+
+    {% endfor %}
+
+    <h2>Total: ₹{{ total }}</h2>
+
+    <a href="/checkout">
+
+    <button>Checkout</button>
+
+</a>
+
+</body>
+</html>

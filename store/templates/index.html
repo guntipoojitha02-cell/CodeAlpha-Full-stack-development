@@ -1,0 +1,59 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>My Store</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+    <nav>
+
+    <a href="/">Home</a>
+
+    <a href="/cart">Cart</a>
+
+    <a href="/signup">Signup</a>
+
+    <a href="/login">Login</a>
+
+    <a href="/logout">Logout</a>
+
+</nav>
+
+    <h1>My E-Commerce Store</h1>
+
+    {% for product in products %}
+
+    <div>
+
+        <div>
+
+    <img src="{{ product.image }}" width="250">
+
+    <a href="/product/{{ product.id }}/">
+
+        <h2>{{ product.name }}</h2>
+
+    </a>
+
+    <p>Price: ₹{{ product.price }}</p>
+
+    <p>{{ product.description }}</p>
+
+</div>
+
+    </div>
+
+    <hr>
+
+    {% endfor %}
+
+</body>
+</html>

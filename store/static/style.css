@@ -1,0 +1,83 @@
+body {
+
+    font-family: Arial;
+
+    background-color: #f5f5f5;
+
+    padding: 20px;
+}
+
+
+h1 {
+
+    text-align: center;
+
+    color: darkblue;
+}
+
+
+div {
+
+    background-color: white;
+
+    padding: 20px;
+
+    margin: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px gray;
+}
+
+
+a {
+
+    text-decoration: none;
+}
+
+
+h2 {
+
+    color: darkgreen;
+}
+
+
+button {
+
+    background-color: blue;
+
+    color: white;
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+
+button:hover {
+
+    background-color: darkblue;
+}
+
+nav {
+
+    background-color: darkblue;
+
+    padding: 15px;
+}
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin-right: 20px;
+
+    font-size: 20px;
+}
